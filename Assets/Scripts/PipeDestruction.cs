@@ -5,7 +5,7 @@ public class PipeDestruction : MonoBehaviour
     [SerializeField] float scatterForce = 5f;
     [SerializeField] string bombTag = "Bomb";
     [SerializeField] GameObject shatteredPipePrefab;
-
+    //кот
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag(bombTag))
